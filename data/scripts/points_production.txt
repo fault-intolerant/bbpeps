@@ -1,0 +1,11 @@
+# The last queue of the coherent-error runs (GPU, complex64), started with run_coherent.sh on 22 Nov 2026: it brings the
+# runs with all chains (_all) of the gross polynomials to their final numbers of shots (earlier lines of the queue had
+# reached fewer shots; the runs are resumable), then the MCMC checks of the color code (whose results are not included).
+gross 12 6 0.08 1000 --which S C U --suffix _all
+gross 12 6 0.10 1000 --which S C U --suffix _all
+gross 12 6 0.04 500 --which S C U --suffix _all
+gross 12 6 0.06 500 --which S C U --suffix _all
+gross 9 6 0.06 700 --which S C U --suffix _all
+gross 9 6 0.08 700 --which S C U --suffix _all
+mcmc colour 9 9 0.12 3000 --chains 256 --burn 500 --backend cupy --dtype complex64 --gb 2
+mcmc colour 9 9 0.14 3000 --chains 256 --burn 500 --backend cupy --dtype complex64 --gb 2

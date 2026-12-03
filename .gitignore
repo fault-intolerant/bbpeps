@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
+
+# Compiled C kernel
+*.so
+*.pyd
+*.o
+
+# Uncompressed per-shot files written while sampling (the stored data are .jsonl.gz)
+*.jsonl
+
+# Editors and OS
+.DS_Store
+.idea/
+.vscode/
+
+# Figures drawn by data/paper/make_figures.py
+data/paper/*.pdf

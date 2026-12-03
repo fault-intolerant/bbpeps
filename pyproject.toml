@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bbpeps"
+version = "0.1.0"
+description = "PEPS for bivariate bicycle codes: Steiner-tree tensors, exact ML decoding, virtual symmetries"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Chao Xu" }, { name = "Mingxin He" }, { name = "Yifei Wang" }, { name = "Yingfei Gu" }]
+requires-python = ">=3.10"
+dependencies = ["numpy>=2.0"]
+keywords = ["quantum error correction", "bivariate bicycle codes", "gross code", "PEPS", "tensor networks",
+            "maximum-likelihood decoding"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: C",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+
+[project.urls]
+Homepage = "https://github.com/fault-intolerant/bbpeps"
+Repository = "https://github.com/fault-intolerant/bbpeps"
+Issues = "https://github.com/fault-intolerant/bbpeps/issues"
+
+[project.optional-dependencies]
+gpu = ["cupy-cuda12x"]
+test = ["pytest"]
+
+[project.scripts]
+bbpeps = "bbpeps.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
