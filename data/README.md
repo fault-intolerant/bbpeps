@@ -12,7 +12,7 @@ The data were sampled by the scripts in `scripts/` (their own loop and seeds, `s
 | file | content | written by |
 |---|---|---|
 | `gross_family.csv` | Fig. 9: ML and BP+OSD on the three tori | `make_csv.py`, from `summary.json` |
-| `colour_threshold.csv` | Fig. 10: the color code on $L\times L$ tori | `make_csv.py`, from `summary.json` |
+| `colour_threshold.csv` | Fig. 10: the color code on $`L\times L`$ tori | `make_csv.py`, from `summary.json` |
 | `coherent_gross.csv` | Fig. 11 and the numbers of Sec. IV D | `make_coherent.py`, from `coherent/coherent_gross_*_all.jsonl.gz` |
 
 `make_figures.py` draws the figures from these files (needs matplotlib) and prints the crossings of the color code.
