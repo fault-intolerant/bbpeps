@@ -2,12 +2,12 @@
 
 Companion code for the paper
 
-> **From Steiner Trees to Exact Maximum-Likelihood Decoding of the Gross Code: an Explicit PEPS Representation of Bivariate Bicycle Codes and Its Applications**, arXiv:XXXX.XXXXX.
+> **From Steiner trees to exact maximum-likelihood decoding of the gross code: an explicit PEPS representation of bivariate bicycle codes and its applications**, [arXiv:2612.05901](https://arxiv.org/abs/2612.05901).
 
 Given the two polynomials $`f`$, $`g`$ of a bivariate bicycle (BB) code it builds the Steiner-tree PEPS tensor, decodes exactly by contracting the PEPS, and computes the anyon module and the code symmetries.
 For a translation-invariant CSS code given by its matrix $`H_X^\dagger`$ it builds the Steiner-forest tensor in any dimension and decodes in two dimensions; the anyon module and the virtual symmetries are for BB codes only, as in the paper.
 
-Version 0.1.0, released with the paper. Names and symbols follow the paper; section, equation and figure numbers refer to arXiv:XXXX.XXXXX (v1).
+Version 0.1.0, released with the paper. Names and symbols follow the paper; section, equation and figure numbers refer to arXiv:2612.05901v1.
 The data of the paper, the scripts that sampled them and the scripts that draw its figures are in [`data/`](data/README.md).
 
 ## Install and test
@@ -241,14 +241,14 @@ What makes it fast:
 
 ## How to cite
 
-If you use this code, please cite the paper (the entry will be completed once the arXiv number is known):
+If you use this code, please cite the paper:
 
 ```bibtex
 @misc{bbpeps2026,
-  title         = {From Steiner Trees to Exact Maximum-Likelihood Decoding of the Gross Code: an Explicit {PEPS} Representation of Bivariate Bicycle Codes and Its Applications},
+  title         = {From {Steiner} trees to exact maximum-likelihood decoding of the gross code: an explicit {PEPS} representation of bivariate bicycle codes and its applications},
   author        = {Xu, Chao and He, Mingxin and Wang, Yifei and Gu, Yingfei},
   year          = {2026},
-  eprint        = {XXXX.XXXXX},
+  eprint        = {2612.05901},
   archivePrefix = {arXiv},
   primaryClass  = {quant-ph}
 }

@@ -1,12 +1,24 @@
 {
   "title": "bbpeps: Steiner PEPS and exact maximum-likelihood decoding of bivariate bicycle codes",
   "upload_type": "software",
-  "description": "<p>Companion code and data of the paper \"From Steiner Trees to Exact Maximum-Likelihood Decoding of the Gross Code: an Explicit PEPS Representation of Bivariate Bicycle Codes and Its Applications\" (C. Xu, M. He, Y. Wang, Y. Gu, 2026).</p><p>Steiner-tree PEPS tensors of bivariate bicycle and other translation-invariant CSS codes, exact maximum-likelihood decoding by transfer-matrix contraction, the anyon module and the code symmetries and virtual symmetries of the tensor. The data/ folder holds every shot behind the figures of the paper, the scripts that sampled them and the scripts that draw the figures.</p>",
+  "description": "<p>Companion code and data of the paper \"From Steiner trees to exact maximum-likelihood decoding of the gross code: an explicit PEPS representation of bivariate bicycle codes and its applications\" (C. Xu, M. He, Y. Wang, Y. Gu, 2026).</p><p>Steiner-tree PEPS tensors of bivariate bicycle and other translation-invariant CSS codes, exact maximum-likelihood decoding by transfer-matrix contraction, the anyon module and the code symmetries and virtual symmetries of the tensor. The data/ folder holds every shot behind the figures of the paper, the scripts that sampled them and the scripts that draw the figures.</p>",
   "creators": [
-    {"name": "Xu, Chao", "affiliation": "Chen-Ning Yang Institute for Advanced Study, Tsinghua University"},
-    {"name": "He, Mingxin", "affiliation": "Chen-Ning Yang Institute for Advanced Study, Tsinghua University"},
-    {"name": "Wang, Yifei", "affiliation": "Chen-Ning Yang Institute for Advanced Study, Tsinghua University"},
-    {"name": "Gu, Yingfei", "affiliation": "Chen-Ning Yang Institute for Advanced Study, Tsinghua University"}
+    {
+      "name": "Xu, Chao",
+      "affiliation": "Chen-Ning Yang Institute for Advanced Study, Tsinghua University"
+    },
+    {
+      "name": "He, Mingxin",
+      "affiliation": "Chen-Ning Yang Institute for Advanced Study, Tsinghua University"
+    },
+    {
+      "name": "Wang, Yifei",
+      "affiliation": "Chen-Ning Yang Institute for Advanced Study, Tsinghua University"
+    },
+    {
+      "name": "Gu, Yingfei",
+      "affiliation": "Chen-Ning Yang Institute for Advanced Study, Tsinghua University"
+    }
   ],
   "license": "MIT",
   "keywords": [
@@ -16,5 +28,13 @@
     "PEPS",
     "tensor networks",
     "maximum-likelihood decoding"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2612.05901",
+      "relation": "isSupplementTo",
+      "scheme": "arxiv",
+      "resource_type": "publication-preprint"
+    }
   ]
 }

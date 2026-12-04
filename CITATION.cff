@@ -1,4 +1,3 @@
-# The arXiv identifier (TODO) is filled in once the paper is on arXiv.
 cff-version: 1.2.0
 message: "If you use this software, please cite the paper below."
 title: "bbpeps"
@@ -6,8 +5,8 @@ version: 0.1.0
 license: MIT
 repository-code: "https://github.com/fault-intolerant/bbpeps"
 abstract: >-
-  Companion code of the paper "From Steiner Trees to Exact Maximum-Likelihood Decoding of the Gross Code:
-  an Explicit PEPS Representation of Bivariate Bicycle Codes and Its Applications": Steiner-tree PEPS
+  Companion code of the paper "From Steiner trees to exact maximum-likelihood decoding of the gross code:
+  an explicit PEPS representation of bivariate bicycle codes and its applications": Steiner-tree PEPS
   tensors of bivariate bicycle and other translation-invariant CSS codes, exact maximum-likelihood
   decoding by transfer-matrix contraction, and the code symmetries and virtual symmetries of the tensor.
 keywords:
@@ -32,7 +31,7 @@ authors:
     affiliation: "Chen-Ning Yang Institute for Advanced Study, Tsinghua University"
 preferred-citation:
   type: article
-  title: "From Steiner Trees to Exact Maximum-Likelihood Decoding of the Gross Code: an Explicit PEPS Representation of Bivariate Bicycle Codes and Its Applications"
+  title: "From Steiner trees to exact maximum-likelihood decoding of the gross code: an explicit PEPS representation of bivariate bicycle codes and its applications"
   authors:
     - family-names: "Xu"
       given-names: "Chao"
@@ -47,7 +46,8 @@ preferred-citation:
       given-names: "Yingfei"
       affiliation: "Chen-Ning Yang Institute for Advanced Study, Tsinghua University"
   year: 2026
+  url: "https://arxiv.org/abs/2612.05901"
   identifiers:
     - type: other
-      value: "arXiv:XXXX.XXXXX"
-      description: "arXiv identifier (TODO)"
+      value: "arXiv:2612.05901"
+      description: "arXiv identifier"

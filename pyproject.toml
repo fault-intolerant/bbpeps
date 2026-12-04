@@ -28,6 +28,7 @@ classifiers = [
 Homepage = "https://github.com/fault-intolerant/bbpeps"
 Repository = "https://github.com/fault-intolerant/bbpeps"
 Issues = "https://github.com/fault-intolerant/bbpeps/issues"
+Paper = "https://arxiv.org/abs/2612.05901"
 
 [project.optional-dependencies]
 gpu = ["cupy-cuda12x"]
