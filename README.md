@@ -1,5 +1,7 @@
 # bbpeps
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.05901-b31b1b.svg)](https://arxiv.org/abs/2612.05901) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24813240.svg)](https://doi.org/10.5281/zenodo.24813240)
+
 Companion code for the paper
 
 > **From Steiner trees to exact maximum-likelihood decoding of the gross code: an explicit PEPS representation of bivariate bicycle codes and its applications**, [arXiv:2612.05901](https://arxiv.org/abs/2612.05901).
@@ -251,6 +253,18 @@ If you use this code, please cite the paper:
   eprint        = {2612.05901},
   archivePrefix = {arXiv},
   primaryClass  = {quant-ph}
+}
+```
+
+To cite the code itself, each release is archived on Zenodo; the DOI [10.5281/zenodo.24813240](https://doi.org/10.5281/zenodo.24813240) always resolves to the latest release, and the Zenodo page lists the DOI of each version:
+
+```bibtex
+@software{bbpeps,
+  title     = {bbpeps: {Steiner} {PEPS} and exact maximum-likelihood decoding of bivariate bicycle codes},
+  author    = {Xu, Chao and He, Mingxin and Wang, Yifei and Gu, Yingfei},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24813240},
+  url       = {https://github.com/fault-intolerant/bbpeps}
 }
 ```
 
